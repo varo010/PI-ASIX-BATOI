@@ -2,6 +2,10 @@
 
 El grupo prepara el **Plan inicial de SIE-Grutinet**. Partimos de la [definición del proyecto](../A1-analisis/05-proyecto.md), el [catálogo de requisitos](../A1-analisis/06-requisitos.md) y la [matriz de trazabilidad](../A1-analisis/07-trazabilidad.md) de la A1.
 
+## Seguimiento de la A2
+
+[Consultar las evidencias del seguimiento por criterio](seguimiento.md).
+
 ## Reparto del trabajo
 
 | Persona | Tarjeta | Aportación |
