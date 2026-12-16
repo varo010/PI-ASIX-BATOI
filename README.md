@@ -1,26 +1,23 @@
-# Proyecto Intermodular · Grupo 3 · 1.º ASIX
+# SIE-Grutinet · Proyecto Intermodular
 
-Repositorio del Proyecto Intermodular (PI) del grupo 3 de 1.º de ASIX del CIPFP Batoi, curso 2026-2027.
+Grupo 3 de 1.º ASIX · CIPFP Batoi · Curso 2026–2027
 
-**Empresa del proyecto:** Grutinet S.L., empresa de Ontinyent que gestiona la venta de marcas y fabricantes en marketplaces (Amazon, Shein, Miravia, TikTok Shop…) y tiene almacén logístico propio.
+Diseñamos el Sistema Informático Empresarial de Grutinet S.L., una empresa de gestión de marketplaces con oficinas y almacén logístico en Ontinyent.
 
-**Integrantes:** Álvaro, Alex, Mauro, Adam, Ivan y Juan Pablo.
+## Actividad actual · A2 Viabilidad y planificación inicial
 
-## Estructura
+- [Empezar la A2](docs/A2-viabilidad/) · Reparto, materiales de partida y entregas.
+- [Guion y planificación](docs/A2-viabilidad/03-planificacion.md) · Fases, responsables, dependencias y duraciones.
+- [Tablero de Trello](https://trello.com/b/dWRUsyuO/sie-grutinet-grupo-3-proyecto-intermodular) · Tareas, estado y enlaces a evidencias.
+- [Bitácora del grupo](docs/A2-viabilidad/bitacora-grupo.md) · Avances, decisiones y pendientes.
 
-```
-docs/
-  A1-analisis/      A1 · Análisis de la empresa y definición del proyecto
-entregas/           Documentos finales en PDF
-```
+**Equipo** · Álvaro, Alex, Mauro, Adam, Iván y Juan Pablo.
 
-## Actividades
+Cada integrante prepara su apartado en una rama propia y abre una pull request a `main`. El grupo revisa la aportación y enlaza el archivo o la PR en la tarjeta de Trello.
 
-| Actividad | Contenido | Estado |
-|---|---|---|
-| [A1 · Análisis de la empresa y definición del proyecto](docs/A1-analisis/) | Dossier de análisis, necesidades y requisitos | Hecho: B1-B6, matriz de trazabilidad y [dossier final en PDF](entregas/A1_Dossier_Grutinet_Grupo3.pdf) |
+## Actividad completada · A1
 
-## Forma de trabajo
+- [Análisis de la empresa y definición del proyecto](docs/A1-analisis/) · Documentación, requisitos y trazabilidad.
+- [Dossier final de la A1](entregas/A1_Dossier_Grutinet_Grupo3.pdf) · Entrega en PDF.
 
-- Cada cambio se hace en una rama propia y entra en `main` mediante una pull request.
-- La documentación se actualiza durante toda la actividad, no solo al final.
+Las versiones finales en PDF se guardan en [entregas](entregas/).
